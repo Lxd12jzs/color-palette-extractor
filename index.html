@@ -1,17 +1,16 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <title>Js слушает музыку</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    
-    <button id="startBtn">Включить прослушку</button>
-    <br><br>    
-    <audio id="myAudio" src="Дико например_kaito.m4a" crossorigin="anonymous" controls></audio>
-
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Palette Extractor</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <label class="file-upload">
+            <input type="file" id="input" accept="image/*">
+            <span>✨ Выберите изображение</span>
+        </label>
+        <canvas id="canvas"></canvas>
+    </body>
     <script src="script.js"></script>
-
-</body>
 </html>
